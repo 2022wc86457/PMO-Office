@@ -1,0 +1,17 @@
+PMO OFFICE - PROJECT PLAN
+
+Project Name: Web Development Project
+
+Objective:
+To develop a web application using Java for backend development
+and JavaScript for frontend development.
+
+Project Tasks:
+1. Requirement Analysis
+2. Project Planning
+3. Backend Development
+4. Frontend Development
+5. Testing and Debugging
+6. Project Deployment
+
+Project Status: In Progress
